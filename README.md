@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+👉 https://primeplay-clone-zoxn.vercel.app
+
+
 PrimePlay is a Prime Video–inspired streaming platform UI built using React, Vite, and Tailwind CSS. The project focuses on delivering a modern, responsive, and interactive user experience similar to real-world OTT platforms.
 
 The application features a visually engaging hero banner, multiple movie carousels such as Trending, Popular, Top 10, and genre-based sections. Each movie card supports smooth hover interactions that reveal detailed information, closely mimicking the Prime Video browsing experience. The UI is fully responsive and optimized for different screen sizes.
